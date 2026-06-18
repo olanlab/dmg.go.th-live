@@ -12,13 +12,8 @@
         <!-- <p class="lead text-center">This is a simple example of a Bootstrap 5 page.</p> -->
 
         <div class="row">
-            <div class="p-3 text-center col-12 col-md-4 col-lg-3 bg-primary text-white" >
-                COL-12
-            </div>
-            <div class="col-12 col-md-4 col-lg-3 bg-success text-white" >
-                COL-12
-            </div>
             
+           
 
             <div class="row">
                 <div class="col-12 col-md-6 col-lg-4">
@@ -62,6 +57,64 @@
             <div class="col-12 mt-5 justify-content-center d-flex">
                 <button class="btn btn-lg btn-outline-primary me-2">Click Me</button>
                 <button class="btn btn-lg btn-outline-warning">Reset </button>
+            </div>
+
+            <div class="col-12 mt-5">
+                <div class="card shadow-sm border-0">
+                    <div class="row g-0">
+                        <div class="col-lg-5 bg-primary text-white p-4 p-lg-5 d-flex flex-column justify-content-center">
+                            <span class="badge text-bg-light text-primary align-self-start mb-3">Register</span>
+                            <h2 class="display-6 mb-3">Create your account</h2>
+                            <p class="mb-0 text-white-50">Fill in your details to get started with your new account.</p>
+                        </div>
+                        <div class="col-lg-7 p-4 p-lg-5">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First name</label>
+                                        <input type="text" class="form-control" id="firstName" placeholder="John" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last name</label>
+                                        <input type="text" class="form-control" id="lastName" placeholder="Doe" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="email" class="form-label">Email address</label>
+                                        <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Phone number</label>
+                                        <input type="tel" class="form-control" id="phone" placeholder="08x-xxx-xxxx">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="city" class="form-label">City</label>
+                                        <input type="text" class="form-control" id="city" placeholder="Bangkok">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="password" class="form-label">Password</label>
+                                        <input type="password" class="form-control" id="password" placeholder="Create a password" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="confirmPassword" class="form-label">Confirm password</label>
+                                        <input type="password" class="form-control" id="confirmPassword" placeholder="Repeat password" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="" id="terms" required>
+                                            <label class="form-check-label" for="terms">
+                                                I agree to the terms and privacy policy
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 d-grid d-md-flex gap-2">
+                                        <button type="submit" class="btn btn-primary btn-lg">Register now</button>
+                                        <button type="reset" class="btn btn-outline-secondary btn-lg">Clear form</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <div class="col-12 mt-5">
